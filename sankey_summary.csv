@@ -1,0 +1,11 @@
+rsid,gene,type,top_tissue,top_process,top_disease
+rs9939609,FTO,Intronic variant,Adipose Tissue,Adipogenesis,Obesity
+rs4988235,LCT,Regulatory variant,Small Intestine,Lactose metabolism,Lactose intolerance
+rs738409,PNPLA3,Missense variant,Liver,Lipid metabolism,NAFLD
+rs1801133,MTHFR,Missense variant,Liver,Folate metabolism,Hyperhomocysteinemia
+rs1799883,FABP2,Missense variant,Small Intestine,Fatty acid absorption,Insulin resistance
+rs1800497,DRD2,Missense variant,Brain,Dopamine signaling,Obesity
+rs9282541,ABCA1,Missense variant,Liver,Cholesterol efflux,Low HDL-C
+rs1801282,PPARG,Missense variant,Adipose Tissue,Adipogenesis,Type 2 diabetes
+rs5219,KCNJ11,Missense variant,Pancreas,Insulin secretion,Type 2 diabetes
+rs1260326,GCKR,Missense variant,Liver,Glucose sensing,Hypertriglyceridemia

@@ -1,0 +1,14 @@
+gen,rsid,funcion,pathway,consecuencia,relevancia_nutrigenetica,categoria_impacto,score_impacto,expresion_promedio,tejido_max_expresion,indice_especificidad
+LDLR,rs5930,Receptor LDL colesterol,Metabolismo colesterol,missense_variant,Alta,Alto,4.0,12.716666666666669,higado,2.8152031454783746
+TAS1R2,rs35874116,Receptor sabor dulce,Percepción sensorial,missense_variant,Alta,Alto,4.0,11.583333333333334,lengua,3.358273381294964
+ABCA1,rs9282541,Transporte colesterol HDL,Metabolismo lípidos,missense_variant,Alta,Alto,3.5,12.300000000000002,higado,2.08130081300813
+FTO,rs9939609,Regulación apetito y metabolismo,Regulación energética,intron_variant,Alta,Medio,3.0,19.383333333333333,tejido_adiposo,1.656061908856406
+LCT,rs4988235,Persistencia lactasa,Digestión carbohidratos,intron_variant,Alta,Medio,2.5,8.716666666666667,intestino,4.875717017208413
+DRD2,rs1800497,Receptor dopamina,Neurotransmisión,missense_variant,Media,Bajo,2.0,10.216666666666669,cerebro,4.424143556280588
+FABP2,rs1799883,Proteína unión ácidos grasos,Transporte lípidos,missense_variant,Media,Bajo,2.0,13.533333333333331,intestino,2.874384236453202
+PNPLA3,rs738409,Metabolismo lípidos hepáticos,Metabolismo lípidos,missense_variant,Media,Bajo,2.0,12.166666666666666,higado,2.679452054794521
+MTHFR,rs1801131,Metabolismo folato,Metabolismo vitaminas,missense_variant,Media,Bajo,1.5,13.633333333333333,higado,2.0831295843520783
+HSD17B4,rs25640,Metabolismo esteroides,Metabolismo esteroides,missense_variant,Media,Bajo,1.5,11.016666666666667,higado,2.0242057488653558
+CD36,rs1761667,Receptor ácidos grasos,Absorción lípidos,intron_variant,Media,Bajo,1.0,15.6,intestino,2.057692307692308
+MERTK,rs4374383,Señalización celular hepática,Señalización celular,intron_variant,Media,,0.0,8.583333333333334,higado,2.201941747572816
+PPP1R3B,rs4240624,Regulación glucógeno,Metabolismo glucosa,intron_variant,Media,,0.0,10.283333333333331,higado,2.460291734197731

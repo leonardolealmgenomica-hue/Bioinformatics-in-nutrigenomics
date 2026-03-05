@@ -1,0 +1,7 @@
+kegg_pathway,kegg_id,genes,gene_count
+Fatty Acid Metabolism,hsa00071,"FABP2, CD36, ABCA1, LDLR, PNPLA3",5
+Carbohydrate Metabolism,hsa00010,"LCT, TAS1R2, FTO",3
+One-Carbon Metabolism,hsa00670,MTHFR,1
+Neurotransmitter Signaling,hsa04728,DRD2,1
+Cholesterol Metabolism,hsa04979,"ABCA1, LDLR, PNPLA3",3
+Taste Transduction,hsa04742,TAS1R2,1

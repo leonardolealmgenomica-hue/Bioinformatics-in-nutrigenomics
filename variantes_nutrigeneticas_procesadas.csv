@@ -1,0 +1,14 @@
+rsid,gen,funcion,cromosoma,posicion,consecuencia,frecuencia_global,gen_ensembl,frecuencia_gnomad,clase_variante,estado
+rs9282541,ABCA1,Transporte colesterol HDL,9,104858554,missense_variant,,Asignado por literatura,,SNP,Validado
+rs1761667,CD36,Receptor ácidos grasos,7,80615623,intron_variant,,Asignado por literatura,,SNP,Validado
+rs1800497,DRD2,Receptor dopamina,11,113400106,missense_variant,,Asignado por literatura,,SNP,Validado
+rs1799883,FABP2,Proteína unión ácidos grasos,4,119320747,missense_variant,,Asignado por literatura,,SNP,Validado
+rs9939609,FTO,Regulación apetito y metabolismo,16,53786615,intron_variant,,Asignado por literatura,,SNP,Validado
+rs25640,HSD17B4,Metabolismo esteroides,5,119475838,missense_variant,,Asignado por literatura,,SNP,Validado
+rs4988235,LCT,Persistencia lactasa,2,135851076,intron_variant,,Asignado por literatura,,SNP,Validado
+rs5930,LDLR,Receptor LDL colesterol,19,11113589,missense_variant,,Asignado por literatura,,SNP,Validado
+rs4374383,MERTK,Señalización celular hepática,2,112013193,intron_variant,0.478414,Asignado por literatura,,SNP,Validado
+rs1801131,MTHFR,Metabolismo folato,1,11794419,missense_variant,,Asignado por literatura,,SNP,Validado
+rs738409,PNPLA3,Metabolismo lípidos hepáticos,22,43928847,missense_variant,,Asignado por literatura,,SNP,Validado
+rs4240624,PPP1R3B,Regulación glucógeno,8,9326721,intron_variant,0.114011,Asignado por literatura,,SNP,Validado
+rs35874116,TAS1R2,Receptor sabor dulce,1,18854899,missense_variant,,Asignado por literatura,"{'af': 0.293662, 'af_afr': 0.323416, 'af_afr_female': 0.323128, 'af_afr_male': 0.323882, 'af_amr': 0.242056, 'af_amr_female': 0.24097, 'af_amr_male': 0.243593, 'af_asj': 0.332472, 'af_asj_female': 0.33572, 'af_asj_male': 0.329405, 'af_eas': 0.105704, 'af_eas_female': 0.104452, 'af_eas_jpn': 0.101449, 'af_eas_kor': 0.149817, 'af_eas_male': 0.106991, 'af_eas_oea': 0.0938908, 'af_female': 0.28909, 'af_fin': 0.292912, 'af_fin_female': 0.294423, 'af_fin_male': 0.291521, 'af_male': 0.297539, 'af_nfe': 0.328085, 'af_nfe_bgr': 0.321025, 'af_nfe_est': 0.2625, 'af_nfe_female': 0.325714, 'af_nfe_male': 0.329951, 'af_nfe_nwe': 0.330504, 'af_nfe_onf': 0.319051, 'af_nfe_seu': 0.357857, 'af_nfe_swe': 0.32315, 'af_oth': 0.319987, 'af_oth_female': 0.322192, 'af_oth_male': 0.317982, 'af_sas': 0.303025, 'af_sas_female': 0.306764, 'af_sas_male': 0.301803}",SNP,Validado

@@ -1,0 +1,14 @@
+gen,numero_variantes,rsids,consecuencias,funcion_principal,cromosoma,relevancia_nutrigenetica
+ABCA1,1,rs9282541,missense_variant,Transporte colesterol HDL,9,Alta
+CD36,1,rs1761667,intron_variant,Receptor ácidos grasos,7,Media
+DRD2,1,rs1800497,missense_variant,Receptor dopamina,11,Media
+FABP2,1,rs1799883,missense_variant,Proteína unión ácidos grasos,4,Media
+FTO,1,rs9939609,intron_variant,Regulación apetito y metabolismo,16,Alta
+HSD17B4,1,rs25640,missense_variant,Metabolismo esteroides,5,Media
+LCT,1,rs4988235,intron_variant,Persistencia lactasa,2,Alta
+LDLR,1,rs5930,missense_variant,Receptor LDL colesterol,19,Alta
+MERTK,1,rs4374383,intron_variant,Señalización celular hepática,2,Media
+MTHFR,1,rs1801131,missense_variant,Metabolismo folato,1,Media
+PNPLA3,1,rs738409,missense_variant,Metabolismo lípidos hepáticos,22,Media
+PPP1R3B,1,rs4240624,intron_variant,Regulación glucógeno,8,Media
+TAS1R2,1,rs35874116,missense_variant,Receptor sabor dulce,1,Alta

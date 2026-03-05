@@ -1,0 +1,14 @@
+rsID,Gene,Variant_Type,Primary_Tissues_Used_in_Sankey,Process_Category,Disease_Categories_Used_in_Sankey,Associated_Diseases_Detailed,Reference
+rs9282541,ABCA1,Missense,Liver; Small Intestine,Lipid metabolism,Dyslipidemia,Low HDL cholesterol; Atherosclerosis; Coronary artery disease,Villarreal-Molina et al. 2007 NEJM
+rs1761667,CD36,Intronic,Liver; Adipose Tissue,Lipid metabolism,Dyslipidemia,Metabolic syndrome; Type 2 diabetes; Dyslipidemia,Corpeleijn et al. 2006 Diabetes
+rs1800497,DRD2,Missense,Brain; Hypothalamus,Appetite & reward signaling,Obesity,Obesity; Binge eating; Substance abuse,Stice et al. 2008 Science
+rs1799883,FABP2,Missense,Liver; Adipose Tissue,Lipid metabolism,Type 2 diabetes; Dyslipidemia,Insulin resistance; Type 2 diabetes; Obesity,Baier et al. 1995 J Clin Invest
+rs9939609,FTO,Intronic,Liver; Adipose Tissue,Appetite & reward signaling,Obesity,Obesity; Type 2 diabetes; Metabolic syndrome,Claussnitzer et al. 2015 NEJM
+rs25640,HSD17B4,Missense,Liver; Adipose Tissue,Lipid metabolism,Liver disease,Hyperlipidemia; Fatty liver disease; Metabolic disorders,Moller et al. 2003 Diabetologia
+rs4988235,LCT,Regulatory,Small Intestine,Glucose / carbohydrate metabolism,Gastrointestinal disorders; Dyslipidemia,Lactose intolerance; Irritable bowel syndrome; Malabsorption,Enattah et al. 2002 Nat Genet
+rs5930,LDLR,Synonymous,Liver,Lipid metabolism,Dyslipidemia,Hypercholesterolemia; Familial hypercholesterolemia; Cardiovascular disease,Hobbs et al. 1990 Annu Rev Genet
+rs4374383,MERTK,Intronic,Adipose Tissue; Macrophages,Glucose / insulin metabolism,Type 2 diabetes; Liver disease,Type 2 diabetes; Obesity; Insulin resistance,Karunakaran et al. 2015 Diabetes
+rs1801133,MTHFR,Missense,Liver; Brain,One-carbon / folate metabolism,Cardiovascular disease; Type 2 diabetes,Hyperhomocysteinemia; Cardiovascular disease; Neural tube defects,Frosst et al. 1995 Nat Genet
+rs738409,PNPLA3,Missense,Liver; Adipose Tissue,Lipid metabolism,Liver disease,NAFLD; Hepatic steatosis; Liver cirrhosis,Romeo et al. 2008 Nat Genet
+rs4240624,PPP1R3B,Intronic,Liver; Muscle,Glucose / insulin metabolism,Type 2 diabetes; Liver disease,Type 2 diabetes; Insulin resistance; Metabolic syndrome,Rung et al. 2009 Nat Genet
+rs35874116,TAS1R2,Missense,Tongue; Small Intestine,Taste & nutrient sensing,Obesity,Sugar preference; Obesity; Type 2 diabetes,Eny et al. 2010 Physiol Genomics

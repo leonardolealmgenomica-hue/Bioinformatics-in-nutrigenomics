@@ -1,0 +1,62 @@
+source,target,value,source_idx,target_idx
+"ABCA1
+(rs9282541)",Missense variant,2.0,0,17
+Adipogenesis,Insulin resistance,0.8999999999999999,1,23
+Adipogenesis,Metabolic syndrome,0.8999999999999999,1,24
+Adipogenesis,Obesity,1.7999999999999998,1,25
+Adipogenesis,Type 2 diabetes,1.7999999999999998,1,26
+Adipose Tissue,Adipogenesis,1.0,2,1
+Adipose Tissue,Appetite regulation,0.5,2,3
+Adipose Tissue,Energy homeostasis,0.5,2,6
+Adipose Tissue,Lipid metabolism,0.5,2,13
+Adipose Tissue,Lipid transport,0.5,2,14
+Appetite regulation,Metabolic syndrome,0.8999999999999999,3,24
+Appetite regulation,Obesity,0.8999999999999999,3,25
+Appetite regulation,Type 2 diabetes,0.8999999999999999,3,26
+Brain,Adipogenesis,0.5,4,1
+Brain,Appetite regulation,0.5,4,3
+Brain,Energy homeostasis,0.5,4,6
+"DRD2
+(rs1800497)",Missense variant,2.0,5,17
+Energy homeostasis,Metabolic syndrome,0.8999999999999999,6,24
+Energy homeostasis,Obesity,0.8999999999999999,6,25
+Energy homeostasis,Type 2 diabetes,0.8999999999999999,6,26
+"FABP2
+(rs1799883)",Missense variant,2.0,7,17
+"FTO
+(rs9939609)",Intronic variant,2.0,8,10
+"GCKR
+(rs1260326)",Missense variant,2.0,9,17
+Intronic variant,Adipose Tissue,1.0,10,2
+Intronic variant,Brain,1.0,10,4
+Intronic variant,Liver,1.0,10,15
+"KCNJ11
+(rs5219)",Missense variant,2.0,11,17
+"LCT
+(rs4988235)",Regulatory variant,2.0,12,21
+Lipid metabolism,NAFLD,1.7999999999999998,13,27
+Lipid metabolism,Type 2 diabetes,0.8999999999999999,13,26
+Lipid transport,Cardiovascular disease,0.8999999999999999,14,28
+Lipid transport,Insulin resistance,0.8999999999999999,14,23
+Lipid transport,Type 2 diabetes,0.8999999999999999,14,26
+Liver,Adipogenesis,1.0,15,1
+Liver,Appetite regulation,0.5,15,3
+Liver,Energy homeostasis,0.5,15,6
+Liver,Lipid metabolism,1.0,15,13
+Liver,Lipid transport,1.0,15,14
+"MTHFR
+(rs1801133)",Missense variant,2.0,16,17
+Missense variant,Adipose Tissue,3.0,17,2
+Missense variant,Brain,3.0,17,4
+Missense variant,Heart,2.0,17,29
+Missense variant,Liver,6.0,17,15
+Missense variant,Pancreas,3.0,17,20
+Missense variant,Small Intestine,1.0,17,22
+"PNPLA3
+(rs738409)",Missense variant,2.0,18,17
+"PPARG
+(rs1801282)",Missense variant,2.0,19,17
+Pancreas,Lipid metabolism,1.0,20,13
+Regulatory variant,Small Intestine,1.0,21,22
+Small Intestine,Lactose metabolism,0.5,22,30
+Small Intestine,Lipid transport,0.5,22,14
